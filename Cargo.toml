@@ -69,7 +69,7 @@ solana-hash = { default-features = false, version = "^2" }
 solana-instruction = { default-features = false, version = "^2" }
 solana-loader-v2-interface = { default-features = false, version = "^2" }
 solana-loader-v3-interface = { default-features = false, version = "^5" }
-solana-message = { default-features = false, version = "^2.4" }
+solana-message = { default-features = false, version = "^3.0" }
 solana-nonce = { default-features = false, version = "^2" }
 solana-program = { default-features = false, version = "^2" }
 solana-program-option = { default-features = false, version = "^2" }
